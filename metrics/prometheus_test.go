@@ -6,11 +6,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/prometheus/client_golang/prometheus"
-	dto "github.com/prometheus/client_model/go"
 	"github.com/justinclev/slow-your-roll/domain"
 	"github.com/justinclev/slow-your-roll/metrics"
 	"github.com/justinclev/slow-your-roll/store/memory"
+	"github.com/prometheus/client_golang/prometheus"
+	dto "github.com/prometheus/client_model/go"
 )
 
 // stubAlgo controls Allow return values.

@@ -7,8 +7,8 @@ import (
 
 	"github.com/justinclev/slow-your-roll/algorithm/slidingwindowlog"
 	"github.com/justinclev/slow-your-roll/domain"
-	"github.com/justinclev/slow-your-roll/internal/testerrors"
 	"github.com/justinclev/slow-your-roll/internal/testclock"
+	"github.com/justinclev/slow-your-roll/internal/testerrors"
 	"github.com/justinclev/slow-your-roll/store/memory"
 )
 

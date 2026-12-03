@@ -8,9 +8,9 @@ import (
 	"time"
 
 	"github.com/alicebob/miniredis/v2"
-	goredis "github.com/redis/go-redis/v9"
 	"github.com/justinclev/slow-your-roll/domain"
 	rstore "github.com/justinclev/slow-your-roll/store/redis"
+	goredis "github.com/redis/go-redis/v9"
 )
 
 func newStore(t *testing.T) (*rstore.Store, *miniredis.Miniredis) {

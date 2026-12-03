@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	goredis "github.com/redis/go-redis/v9"
 	"github.com/justinclev/slow-your-roll/domain"
 	rstore "github.com/justinclev/slow-your-roll/store/redis"
+	goredis "github.com/redis/go-redis/v9"
 )
 
 func newTestClient(t *testing.T) goredis.UniversalClient {

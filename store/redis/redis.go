@@ -6,8 +6,8 @@ import (
 	"errors"
 	"time"
 
-	"github.com/redis/go-redis/v9"
 	"github.com/justinclev/slow-your-roll/domain"
+	"github.com/redis/go-redis/v9"
 )
 
 // redisEntry is the JSON envelope stored in Redis.

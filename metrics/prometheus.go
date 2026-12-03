@@ -5,17 +5,17 @@ import (
 	"strings"
 	"time"
 
-	"github.com/prometheus/client_golang/prometheus"
 	"github.com/justinclev/slow-your-roll/domain"
+	"github.com/prometheus/client_golang/prometheus"
 )
 
 // Collector wraps a domain.Algorithm and records Prometheus metrics
 // for every Allow call. It satisfies domain.Algorithm so it is
 // transparent to Limiter.
 type Collector struct {
-	inner    domain.Algorithm
-	allowed  *prometheus.CounterVec
-	denied   *prometheus.CounterVec
+	inner     domain.Algorithm
+	allowed   *prometheus.CounterVec
+	denied    *prometheus.CounterVec
 	remaining *prometheus.HistogramVec
 	duration  *prometheus.HistogramVec
 }
